@@ -1,0 +1,60 @@
+[debug] [2026-12-17T06:40:07.088Z] ----------------------------------------------------------------------
+[debug] [2026-12-17T06:40:07.090Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\VIDYABHARATHY\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:rules --project yachty-operative-rk6kr --debug
+[debug] [2026-12-17T06:40:07.091Z] CLI Version:   16.0.0
+[debug] [2026-12-17T06:40:07.091Z] Platform:      win32
+[debug] [2026-12-17T06:40:07.091Z] Node Version:  v24.18.0
+[debug] [2026-12-17T06:40:07.091Z] Detected Agent: github_copilot_vscode_agent
+[debug] [2026-12-17T06:40:07.091Z] Time:          Thu Dec 17 2026 12:10:07 GMT+0530 (India Standard Time)
+[debug] [2026-12-17T06:40:07.091Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-17T06:40:11.704Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-17T06:40:11.705Z] > authorizing via signed-in user (bharathyraja1203@gmail.com)
+[debug] [2026-12-17T06:40:11.705Z] [iam] checking project yachty-operative-rk6kr for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]
+[debug] [2026-12-17T06:40:11.724Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:11.725Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:11.726Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/yachty-operative-rk6kr:testIamPermissions [none]
+[debug] [2026-12-17T06:40:11.726Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/yachty-operative-rk6kr:testIamPermissions  x-goog-user-project=yachty-operative-rk6kr
+[debug] [2026-12-17T06:40:11.726Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/yachty-operative-rk6kr:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[debug] [2026-12-17T06:40:13.254Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/yachty-operative-rk6kr:testIamPermissions 200
+[debug] [2026-12-17T06:40:13.254Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/yachty-operative-rk6kr:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[info] 
+[info] === Deploying to 'yachty-operative-rk6kr'...
+[info] 
+[info] i  deploying firestore 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-12-17T06:40:13.266Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:13.267Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:13.267Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/yachty-operative-rk6kr/databases/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a [none]
+[debug] [2026-12-17T06:40:13.267Z] >>> [apiv2][(partial)header] GET https://firestore.googleapis.com/v1/projects/yachty-operative-rk6kr/databases/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a  x-goog-user-project=yachty-operative-rk6kr
+[debug] [2026-12-17T06:40:14.580Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/yachty-operative-rk6kr/databases/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a 200
+[debug] [2026-12-17T06:40:14.581Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/yachty-operative-rk6kr/databases/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a {"name":"projects/yachty-operative-rk6kr/databases/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a","uid":"8c6fa790-999b-4170-9b2d-3f7d51b063cb","createTime":"2026-12-15T08:55:28.211388Z","updateTime":"2026-12-15T08:55:28.211388Z","locationId":"us-west1","type":"FIRESTORE_NATIVE","concurrencyMode":"OPTIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-12-17T05:40:14.206765Z","appEngineIntegrationMode":"DISABLED","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"ENTERPRISE","freeTier":false,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","firestoreDataAccessMode":"DATA_ACCESS_MODE_ENABLED","mongodbCompatibleDataAccessMode":"DATA_ACCESS_MODE_DISABLED","freeTierLimited":true,"etag":"IJrpxM/q2ZgDMKq1p5CF1ZgD"}
+[info] i  cloud.firestore: checking firebase/firestore.rules for compilation errors... 
+[debug] [2026-12-17T06:40:14.586Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:14.587Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:14.587Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr:test [none]
+[debug] [2026-12-17T06:40:14.588Z] >>> [apiv2][(partial)header] POST https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr:test  x-goog-user-project=yachty-operative-rk6kr
+[debug] [2026-12-17T06:40:14.588Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr:test [omitted]
+[debug] [2026-12-17T06:40:15.027Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr:test 200
+[debug] [2026-12-17T06:40:15.027Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr:test {}
+[info] +  cloud.firestore: rules file firebase/firestore.rules compiled successfully 
+[debug] [2026-12-17T06:40:15.031Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:15.032Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:15.032Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/releases pageSize=10&pageToken=
+[debug] [2026-12-17T06:40:15.032Z] >>> [apiv2][(partial)header] GET https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/releases  x-goog-user-project=yachty-operative-rk6kr
+[debug] [2026-12-17T06:40:16.408Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/releases 200
+[debug] [2026-12-17T06:40:16.409Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/releases {"releases":[{"name":"projects/yachty-operative-rk6kr/releases/cloud.firestore/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a","rulesetName":"projects/yachty-operative-rk6kr/rulesets/27bbd126-14c3-453e-bfaf-f9fc959ca514","createTime":"2026-12-15T08:55:26.598209Z","updateTime":"2026-12-17T06:39:55.110230Z"},{"name":"projects/yachty-operative-rk6kr/releases/cloud.firestore/ai-studio-38e35312-709c-432c-b7c0-244ded78cde8","rulesetName":"projects/yachty-operative-rk6kr/rulesets/8e309460-db27-468e-8c66-7c4f27465777","createTime":"2026-07-10T16:44:48.473160Z","updateTime":"2026-07-10T16:44:48.473160Z"},{"name":"projects/yachty-operative-rk6kr/releases/cloud.firestore/ai-studio-crewcraftnexus-32cd3017-757c-4fd0-b047-02d8c1bf49c6","rulesetName":"projects/yachty-operative-rk6kr/rulesets/16268a27-5bcd-41f8-b0e2-d19d2959e6b6","createTime":"2026-07-07T17:31:49.559979Z","updateTime":"2026-07-07T18:10:26.834023Z"},{"name":"projects/yachty-operative-rk6kr/releases/cloud.firestore/null","rulesetName":"projects/yachty-operative-rk6kr/rulesets/037b1a41-b526-4d5a-bf21-b680ebe37058","createTime":"2026-07-07T17:58:07.530311Z","updateTime":"2026-07-07T17:58:07.530311Z"}]}
+[debug] [2026-12-17T06:40:16.427Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:16.427Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:16.427Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/rulesets/27bbd126-14c3-453e-bfaf-f9fc959ca514 [none]
+[debug] [2026-12-17T06:40:16.428Z] >>> [apiv2][(partial)header] GET https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/rulesets/27bbd126-14c3-453e-bfaf-f9fc959ca514  x-goog-user-project=yachty-operative-rk6kr
+[debug] [2026-12-17T06:40:17.734Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/rulesets/27bbd126-14c3-453e-bfaf-f9fc959ca514 200
+[debug] [2026-12-17T06:40:17.735Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/rulesets/27bbd126-14c3-453e-bfaf-f9fc959ca514 [omitted]
+[info] i  firestore: latest version of firebase/firestore.rules already up to date, skipping upload... 
+[debug] [2026-12-17T06:40:17.739Z] [rules] releasing cloud.firestore/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a with ruleset projects/yachty-operative-rk6kr/rulesets/27bbd126-14c3-453e-bfaf-f9fc959ca514
+[debug] [2026-12-17T06:40:17.740Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:17.740Z] Checked if tokens are valid: true, expires at: 1797492937454
+[debug] [2026-12-17T06:40:17.740Z] >>> [apiv2][query] PATCH https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/releases/cloud.firestore/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a [none]
+[debug] [2026-12-17T06:40:17.740Z] >>> [apiv2][(partial)header] PATCH https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/releases/cloud.firestore/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a  x-goog-user-project=yachty-operative-rk6kr
+[debug] [2026-12-17T06:40:17.741Z] >>> [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/releases/cloud.firestore/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a {"release":{"name":"projects/yachty-operative-rk6kr/releases/cloud.firestore/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a","rulesetName":"projects/yachty-operative-rk6kr/rulesets/27bbd126-14c3-453e-bfaf-f9fc959ca514"}}
+[debug] [2026-12-17T06:40:19.122Z] <<< [apiv2][status] PATCH https://firebaserules.googleapis.com/v1/projects/yachty-operative-rk6kr/releases/cloud.firestore/ai-studio-1cd07c18-44f2-4d8c-9aa2-0696db0e750a 200
