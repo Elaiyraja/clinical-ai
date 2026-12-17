@@ -17,7 +17,7 @@ This is an educational prototype, **not a medical device, diagnostic tool, clini
 Cancer stage is not inferred by this app. A stage can only be entered as a clinician-confirmed documented value, with its source and date.
 
 ## Requirements
-- Node.js 20+ (LTS recommended)
+- Node.js 24.x (LTS)
 - npm
 - VS Code
 - A Firebase project
@@ -84,9 +84,28 @@ Open the Vite URL shown in the terminal (usually http://localhost:5173).
 
 The backend verifies Firebase ID tokens for API requests. The frontend sends the current user's Firebase ID token.
 
+## Deploy the whole site to Vercel
+Deploy this project as **one Vercel project**. In Vercel, set the Root Directory to the folder containing this README and the root `package.json` (the `ClinicalCare-AI` folder). The root Vercel configuration builds the frontend and routes `/api/*` to the backend function, so both use the same domain.
+
+Add these environment variables to the Vercel project:
+- `VITE_FIREBASE_API_KEY`
+- `VITE_FIREBASE_AUTH_DOMAIN`
+- `VITE_FIREBASE_PROJECT_ID`
+- `VITE_FIREBASE_STORAGE_BUCKET`
+- `VITE_FIREBASE_MESSAGING_SENDER_ID`
+- `VITE_FIREBASE_APP_ID`
+- `FIREBASE_API_KEY` — the Firebase Web API key, used by the backend to verify ID tokens
+- `FIREBASE_PROJECT_ID`
+- `GEMINI_API_KEY`
+
+Set them for the Production environment (and Preview if needed), then deploy. The frontend uses same-origin `/api` requests in production; no separate backend URL or second Vercel project is needed. Verify the deployment at `/api/health`.
+
+Do not set `FIREBASE_SERVICE_ACCOUNT_PATH` on Vercel; it is only for local development because the path refers to a file on your computer. Keep `GEMINI_API_KEY` private.
+
 ## Project structure
 ```text
 ClinicalCare-AI/
+├── api/
 ├── frontend/
 ├── backend/
 ├── firebase/

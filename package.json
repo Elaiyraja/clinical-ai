@@ -1,0 +1,16 @@
+{
+  "name": "clinicalcare-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace clinicalcare-ai-frontend"
+  }
+}
